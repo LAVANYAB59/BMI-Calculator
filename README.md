@@ -1,16 +1,88 @@
-# React + Vite
+🧮 BMI Calculator
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and user-friendly Body Mass Index (BMI) Calculator that calculates BMI based on a user's height and weight and categorizes the result into standard health ranges.
 
-Currently, two official plugins are available:
+📌 About the Project
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+This project calculates Body Mass Index (BMI) using the formula:
 
-## React Compiler
+BMI = weight (kg) / (height (m))²
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+It helps users quickly determine whether they are:
 
-## Expanding the ESLint configuration
+Underweight
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Normal weight
+
+Overweight
+
+Obese
+
+🚀 Features
+
+Accurate BMI calculation
+
+Automatic classification based on BMI value
+
+Clean and user-friendly interface
+
+Fast and responsive performance
+
+Simple and maintainable code structure
+
+🛠️ Technologies Used
+
+
+HTML
+
+CSS
+
+JavaScript
+
+React
+
+Lav-app/
+│
+├── public/              # Public files
+├── src/                 # Main source code
+│   ├── assets/          # Images and other assets
+│   ├── App.jsx          # Main App component
+│   ├── BMICalc.jsx      # BMI calculator component
+│   ├── Result.jsx       # Displays BMI result
+│   ├── App.css          # App styles
+│   ├── index.css        # Global styles
+│   └── main.jsx         # Entry point of the app
+│
+├── index.html           # Main HTML file
+├── package.json         # Project dependencies
+├── vite.config.js       # Vite configuration
+└── README.md            # Project documentation
+
+📊 BMI Categories
+
+BMI Range	Category
+
+Below 18.5	Underweight
+
+18.5 – 24.9	Normal weight
+
+25.0 – 29.9	Overweight
+
+30.0 and above	Obese
+
+🎯 Future Improvements
+
+Store BMI history
+
+Improve UI/UX
+
+Output:
+
+<img width="1909" height="908" alt="image" src="https://github.com/user-attachments/assets/a53851fb-baf3-4611-b3be-7722b90ef80f" />
+
+<img width="1165" height="739" alt="image" src="https://github.com/user-attachments/assets/d9d2a45b-8e00-4a89-9a1d-10080c5c6fb5" />
+
+<img width="1919" height="891" alt="image" src="https://github.com/user-attachments/assets/9db92fe5-715b-4e7c-b650-33eb12b5f204" />
+
+
+
