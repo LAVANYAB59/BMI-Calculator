@@ -43,20 +43,33 @@ React
 
 Lav-app/
 │
-├── public/              # Public files
-├── src/                 # Main source code
-│   ├── assets/          # Images and other assets
-│   ├── App.jsx          # Main App component
-│   ├── BMICalc.jsx      # BMI calculator component
-│   ├── Result.jsx       # Displays BMI result
-│   ├── App.css          # App styles
-│   ├── index.css        # Global styles
-│   └── main.jsx         # Entry point of the app
+
+├── public/
+
+├── src/ 
+
+│   ├── assets/
+
+│   ├── App.jsx
+
+│   ├── BMICalc.jsx
+
+│   ├── Result.jsx 
+
+│   ├── App.css 
+
+│   ├── index.css 
+
+│   └── main.jsx 
+
 │
-├── index.html           # Main HTML file
-├── package.json         # Project dependencies
-├── vite.config.js       # Vite configuration
-└── README.md            # Project documentation
+├── index.html 
+
+├── package.json
+
+├── vite.config.js 
+
+└── README.md          
 
 📊 BMI Categories
 
